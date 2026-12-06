@@ -1,21 +1,17 @@
 # Yubi Engineering Campus Challenge --- Submission
 
-  ----------------------------------------------------------------------------
-  Field                               Details
-  ----------------------------------- ----------------------------------------
   **Candidate Name**                  Naveen
 
   **Roll Number**                     23BCE1579
 
   **Institution**                     VIT Chennai
 
-  **Selected Problem**                Problem 4 --- AI Voice Agent Safety &
+  **Selected Problem**                Problem 4 - AI Voice Agent Safety &
                                       Invariant Verification
 
   **GitHub Repository**               <https://github.com/dumb-croco/Sentra>
 
   **Commit SHA**                      `ce8c2f575d4f25335a90c2f6a85206e0017515e6`
-  ----------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
